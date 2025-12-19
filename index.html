@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<title>Mybingo</title>
+</head>
+<body>
+	<div class="bg">
+	</div>
+	<div class="bingo-img">
+		<img class="tonakai" src="img/tonakai02.png" alt="トナカイ">
+		<img class="santa" src="img/santa02.png" alt="サンタ">
+	</div>
+	<div class="content">
+
+		<section class="bingo-table">
+			<table>
+				<thead>
+					<tr>
+						<th>B</th>
+						<th>I</th>
+						<th>N</th>
+						<th>G</th>
+						<th>O</th>
+					</tr>
+				</thead>
+				<tbody>
+				</tbody>
+			</table>
+		</section>
+
+		<div class="roulette-container">
+			<div class="roulette-container_inner">
+				<div id="display">?</div>
+				<button id="spinBtn">START</button>
+			</div>
+			<div class="roulette-container_inner">
+				<div id="history">
+					<h3>もう出た数字</h3>
+					<ul id="historyList"></ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="js/main.js"></script>
+</body>
+</html>
